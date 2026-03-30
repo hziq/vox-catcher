@@ -1,0 +1,7 @@
+funasr>=1.0
+torch>=2.0
+torchaudio
+numpy
+pyyaml
+watchdog
+# dashscope  # 阿里云百炼（暂不用）

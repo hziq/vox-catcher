@@ -1,0 +1,31 @@
+# 声纹数据（含个人生物信息）
+voiceprints/**/*.npy
+
+# 转写输出和日志
+output/*.txt
+output/*.md
+output/*.json
+output/*.orig
+logs/*.log
+logs/*.json
+
+archive/
+test_samples/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+.claude/
+
+# 个人配置覆盖
+config.local.yaml

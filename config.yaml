@@ -1,0 +1,26 @@
+# vox-catcher 全局配置
+# 路径支持 ~ 展开，也支持相对于项目目录的路径
+
+# Python 解释器路径（macOS 用 python3.12，其他系统可能是 python3）
+python: "python3.12"
+
+# watchdog 监控目录（把录音文件放到这个目录的子文件夹里）
+watch_dir: "~/AudioInbox"
+
+# 默认场景
+default_scene: "other"
+
+# 纠错词典路径（留空则不纠错）
+correction_dict: ""
+
+# 热词文件路径（留空则不用热词）
+hotword_file: ""
+
+# 声纹识别相似度阈值（0-1，越高越严格，推荐 0.55）
+voiceprint_threshold: 0.55
+
+# 转写结果暂存目录（留空则用项目内 output/）
+output_dir: ""
+
+# 已处理音频归档目录（留空则用项目内 archive/）
+archive_dir: ""

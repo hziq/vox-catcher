@@ -1,0 +1,18 @@
+# 语音日记（单人独白）
+name: 语音日记
+privacy: cloud_ok
+transcriber: funasr_local
+speaker_library: diary
+
+preprocessing:
+  denoise: "auto"
+  denoise_strength: 25
+
+output:
+  dir: ""
+
+speaker:
+  min_speakers: 1
+  max_speakers: 1
+  unknown_label: "我"
+  enroll_prompt: false

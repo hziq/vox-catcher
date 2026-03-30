@@ -1,0 +1,16 @@
+# 隐私场景模板 — 适用于不希望数据离开本机的录音
+name: 隐私场景
+privacy: local_only
+transcriber: funasr_local
+speaker_library: private
+
+output:
+  dir: ""
+  skip_staging: true
+  clean_temp: immediate
+
+speaker:
+  min_speakers: 2
+  max_speakers: 2
+  unknown_label: "对方"
+  enroll_prompt: false

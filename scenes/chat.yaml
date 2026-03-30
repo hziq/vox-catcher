@@ -1,0 +1,14 @@
+# 非正式对话（复用 meeting 声纹库）
+name: 非正式对话
+privacy: cloud_ok
+transcriber: funasr_local
+speaker_library: meeting
+
+output:
+  dir: ""
+
+speaker:
+  min_speakers: 2
+  max_speakers: 4
+  unknown_label: "未知-{n}"
+  enroll_prompt: false

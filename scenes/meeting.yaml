@@ -1,0 +1,20 @@
+# 工作会议场景
+name: 工作会议
+privacy: cloud_ok
+transcriber: funasr_local
+speaker_library: meeting
+
+output:
+  dir: ""
+
+speaker:
+  min_speakers: 2
+  max_speakers: 8
+  unknown_label: "未知-{n}"
+  enroll_prompt: true
+
+post_actions:
+  - label: "生成会议纪要（示例，需要 Claude Code）"
+    command: "claude -p '请分析这份会议逐字稿，提取关键议题、决策和待办：{transcript_path}'"
+  - label: "归档音频"
+    command: "mv {audio_path} archive/"
